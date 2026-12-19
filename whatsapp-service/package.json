@@ -1,0 +1,17 @@
+{
+  "name": "fleethq-whatsapp-service",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node init && node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "pg": "^8.16.3",
+    "pino": "^9.5.0",
+    "qrcode": "^1.5.4"
+  }
+}
